@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlexUni Bus | Checkout & Payment</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="main-header">
+    <h1>AlexUni Bus</h1>
+    <p>Flexible University Bus Transportation for Alexandria Students</p>
+
+    <nav id="main-nav">
+        <button type="button" id="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="login.html">Login / Sign Up</a></li>
+            <li><a href="customize-trip.html">Customize Trip</a></li>
+            <li><a href="buses.html">Available Buses</a></li>
+            <li><a href="checkout.html" class="active">Checkout</a></li>
+            <li><a href="confirmation.html">Confirmation</a></li>
+        </ul>
+    </nav>
+</header>
+<main class="container">
+
+    <!-- Ticket Summary Box -->
+    <section id="order-summary" class="card">
+        <h2>Step 4: Ticket Summary</h2>
+        <ul>
+            <li><strong>Bus Line:</strong> Bus B2 (Club Late Line)</li>
+            <li><strong>Ticket Type:</strong> Full Round-Trip Ticket</li>
+            <li><strong>Route:</strong> Smouha &harr; University Clubs Center</li>
+            <li><strong>Times:</strong> 08:30 AM Departure | 06:30 PM Return</li>
+            <li><strong>Total Price:</strong> 90 EGP</li>
+        </ul>
+    </section>
+    <!-- Payment Form -->
+    <section id="payment-section" class="card">
+        <h2>Choose Payment Method</h2>
+        <form action="confirm_booking.php" method="post" id="payment-form">
+
+            <!-- Option 1: InstaPay -->
+            <div class="radio-option">
+                <input type="radio" id="pay-instapay" name="paymentMethod" value="InstaPay" checked required>
+                <label for="pay-instapay"><strong>InstaPay</strong> (Instant Bank Transfer)</label>
+            </div>
+
+            <div class="form-group" id="instapay-details">
+                <label for="instapay-user">Your InstaPay Address (IPA) or Phone Number:</label>
+                <input type="text" id="instapay-user" name="instapayUser" placeholder="username@instapay">
+            </div>
+
+            <!-- Option 2: Visa -->
+            <div class="radio-option">
+                <input type="radio" id="pay-visa" name="paymentMethod" value="Visa" required>
+                <label for="pay-visa"><strong>Visa / MasterCard</strong></label>
+            </div>
+
+            <div class="form-group" id="visa-details">
+                <label for="card-number">Card Number:</label>
+                <input type="text" id="card-number" name="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+
+                <label for="card-expiry">Expiry Date:</label>
+                <input type="text" id="card-expiry" name="cardExpiry" placeholder="MM/YY" maxlength="5">
+
+                <label for="card-cvv">CVV:</label>
+                <input type="password" id="card-cvv" name="cardCvv" placeholder="123" maxlength="3">
+            </div>
+
+            <!-- Option 3: Cash -->
+            <div class="radio-option">
+                <input type="radio" id="pay-cash" name="paymentMethod" value="Cash" required>
+                <label for="pay-cash"><strong>Cash on the Day of the Ride</strong> (Pay directly to the bus driver)</label>
+            </div>
+
+            <button type="submit" class="btn">Confirm &amp; Pay</button>
+        </form>
+    </section>
+
+</main>
+
+<footer id="main-footer">
+    <div class="conact">
+        <p>Contact us!</p>
+        <div id="mail">
+            <p>Email address: AlexUni_Bus@gamil.com <a href="https://mail.google.com/mail/u/0/?hl=ar#inbox"></a></p>
+        </div>
+    </div>
+    <p> 2026 AlexUni Bus Transportation System</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

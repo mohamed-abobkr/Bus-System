@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AlexUni Bus | Booking Confirmation</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header id="main-header">
+    <h1>AlexUni Bus</h1>
+    <p>Flexible University Bus Transportation for Alexandria Students</p>
+
+    <nav id="main-nav">
+        <button type="button" id="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="login.html">Login / Sign Up</a></li>
+            <li><a href="customize-trip.html">Customize Trip</a></li>
+            <li><a href="buses.html">Available Buses</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <li><a href="confirmation.html" class="active">Confirmation</a></li>
+        </ul>
+    </nav>
+</header>
+<main class="container">
+
+    <!-- Confirmation Receipt Box -->
+    <section id="confirmation-box" class="card">
+        <h2 id="confirmation-title">Booking Confirmed!</h2>
+        <p id="confirmation-note">Your seat has been reserved. Show this digital ticket to the bus driver upon boarding.</p>
+        <div class="ticket-receipt">
+            <h3>Digital Bus Pass</h3>
+            <div id="receipt-details"><p>Loading…</p></div>
+        </div>
+
+        <div class="action-buttons">
+            <a href="index.html" class="btn">Back to Dashboard</a>
+            <a href="customize-trip.html" class="btn-secondary">Book Another Ride</a>
+        </div>
+    </section>
+
+</main>
+
+<footer id="main-footer">
+    <div class="contact">
+        <p>Contact us!</p>
+        <div id="mail">
+            <p>Email address: AlexUni_Bus@gamil.com</p>
+        </div>
+    </div>
+    <p> 2026 AlexUni Bus Transportation System</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlexUni Bus | Customize Trip</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="main-header">
+    <h1>AlexUni Bus</h1>
+    <p>Flexible University Bus Transportation for Alexandria Students</p>
+    <nav id="main-nav">
+        <button type="button" id="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="login.html">Login / Sign Up</a></li>
+            <li><a href="customize-trip.html" class="active">Customize Trip</a></li>
+            <li><a href="buses.html">Available Buses</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <li><a href="confirmation.html">Confirmation</a></li>
+        </ul>
+    </nav>
+</header>
+<main class="container">
+    <section id="customize-section" class="card">
+        <h2>Step 2: Customize Your Trip</h2>
+        <p>Select your date or weekly days, preferred departure/return times, and pickup/drop-off points.</p>
+
+        <form action="buses.html" method="get" id="customize-form">
+
+            <!-- Group 1 -->
+            <fieldset class="form-fieldset">
+                <legend>1. Select Date (Single Day) or Days (Weekly Ticket)</legend>
+
+                <div class="form-group">
+                    <label for="trip-date">For Single Day Ticket - Choose Date:</label>
+                    <input type="date" id="trip-date" name="tripDate">
+                </div>
+
+                <div class="form-group">
+                    <p>For Weekly Ticket - Choose Days:</p>
+                    <label><input type="checkbox" name="days" value="sat"> Saturday</label>
+                    <label><input type="checkbox" name="days" value="sun"> Sunday</label>
+                    <label><input type="checkbox" name="days" value="mon"> Monday</label>
+                    <label><input type="checkbox" name="days" value="tue"> Tuesday</label>
+                    <label><input type="checkbox" name="days" value="wed"> Wednesday</label>
+                    <label><input type="checkbox" name="days" value="thu"> Thursday</label>
+                    <label><input type="checkbox" id="entire-week" name="days" value="all"> <strong>Entire Week</strong></label>
+                </div>
+
+                <button type="button" class="btn-secondary" id="reset-ticket">Reset Date / Days</button>
+            </fieldset>
+
+            <!-- Group 2 -->
+            <fieldset class="form-fieldset">
+                <legend>2. Choose Departure &amp; Return Times</legend>
+
+                <div class="form-group">
+                    <label for="departure-time">Morning Departure Time (To University):</label>
+                    <select id="departure-time" name="departureTime" required>
+                        <option value="">-- Select Departure Time --</option>
+                        <option value="07:00 AM">07:00 AM (Early Lectures)</option>
+                        <option value="08:30 AM">08:30 AM (Standard Morning)</option>
+                        <option value="10:30 AM">10:30 AM (Late Start)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="return-time">Return Time (Back to Alexandria):</label>
+                    <select id="return-time" name="returnTime" required>
+                        <option value="">-- Select Return Time --</option>
+                        <option value="02:30 PM">02:30 PM (Early Finish)</option>
+                        <option value="04:00 PM">04:00 PM (End of Classes)</option>
+                        <option value="06:30 PM">06:30 PM (Evening Club Activities)</option>
+                        <option value="08:30 PM">08:30 PM (Late Night Return)</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <!-- Group 3 -->
+            <fieldset class="form-fieldset">
+                <legend>3. Choose Pickup &amp; Drop-off Locations</legend>
+
+                <div class="form-group">
+                    <label for="pickup-location">Alexandria Pickup / Drop-off Stop:</label>
+                    <select id="pickup-location" name="pickupLocation" required>
+                        <option value="">-- Select Alexandria Stop --</option>
+                        <option value="Smouha">Smouha (Victor Emmanuel Square)</option>
+                        <option value="Sidi Gaber">Sidi Gaber Station</option>
+                        <option value="Gleem">Gleem Bay / Abu Qir St.</option>
+                        <option value="Miami">Miami (Khalid Ibn Al Walid)</option>
+                        <option value="Mahatet El Raml">Mahatet El Raml</option>
+                        <option value="Agami">Agami (Bitash)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="uni-location">University Pickup / Drop-off Point:</label>
+                    <select id="uni-location" name="uniLocation" required>
+                        <option value="">-- Select University Point --</option>
+                        <option value="Main Academic Gate">Main Academic Gate</option>
+                        <option value="University Housing">University Housing (Dorms)</option>
+                        <option value="Student Activities & Clubs Center">Student Activities &amp; Clubs Center</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="btn">Search Available Buses</button>
+        </form>
+    </section>
+
+</main>
+
+<footer id="main-footer">
+    <div class="conact">
+        <p>Contact us!</p>
+        <div id="mail">
+            <p>Email address: AlexUni_Bus@gamil.com <a href="https://mail.google.com/mail/u/0/?hl=ar#inbox"></a></p>
+        </div>
+    </div>
+    <p> 2026 AlexUni Bus Transportation System</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

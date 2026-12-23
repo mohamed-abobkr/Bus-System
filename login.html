@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AlexUni Bus | Login &amp; Sign Up</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header id="main-header">
+    <h1>AlexUni Bus</h1>
+    <p>Flexible University Bus Transportation for Alexandria Students</p>
+
+    <nav id="main-nav">
+        <button type="button" id="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="login.html" class="active">Login / Sign Up</a></li>
+            <li><a href="customize-trip.html">Customize Trip</a></li>
+            <li><a href="buses.html">Available Buses</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <li><a href="confirmation.html">Confirmation</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="container">
+    <section id="auth-intro" class="card">
+        <h2>Student Account Access</h2>
+        <p>Log in or create a new account to enter your details and start customizing your bus ticket.</p>
+    </section>
+
+    <!-- Switch between the two forms -->
+    <div class="auth-switch">
+        <button type="button" class="btn" id="show-login" aria-pressed="true">Student Login</button>
+        <button type="button" class="btn-secondary" id="show-signup" aria-pressed="false">Create New Account</button>
+    </div>
+
+    <!-- Login -->
+    <section id="login-section" class="card">
+        <h2>Student Login</h2>
+        <form action="api/auth.php" method="post" id="login-form">
+            <div class="form-group">
+                <label for="login-email">University Email:</label>
+                <input type="email" id="login-email" name="email" placeholder="example@ejust.edu.eg" required="required" />
+            </div>
+
+            <div class="form-group">
+                <label for="login-password">Password:</label>
+                <input type="password" id="login-password" name="password" placeholder="Enter your password" required="required" />
+            </div>
+
+            <button type="submit" class="btn">Login &amp; Customize Trip</button>
+        </form>
+    </section>
+
+    <!-- Sign Up -->
+    <section id="signup-section" class="card hidden">
+        <h2>Create New Account</h2>
+        <form action="api/auth.php" method="post" id="signup-form">
+            <div class="form-group">
+                <label for="full-name">Full Name:</label>
+                <input type="text" id="full-name" name="fullname" placeholder="Enter your full name" required="required" />
+            </div>
+
+            <div class="form-group">
+                <label for="student-id">University ID:</label>
+                <input type="text" id="student-id" name="studentid" placeholder="e.g. 320250174" required="required" />
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="01xxxxxxxxx" required="required" />
+            </div>
+
+            <div class="form-group">
+                <label for="signup-email">Email Address:</label>
+                <input type="email" id="signup-email" name="email" placeholder="student@ejust.edu.eg" required="required" />
+            </div>
+
+            <div class="form-group">
+                <label for="default-area">Default Pickup Area in Alexandria:</label>
+                <select id="default-area" name="area" required="required">
+                    <option value="">-- Choose Your Area --</option>
+                    <option value="smouha">Smouha</option>
+                    <option value="sidi-gaber">Sidi Gaber</option>
+                    <option value="gleem">Gleem</option>
+                    <option value="miami">Miami</option>
+                    <option value="mahatet-el-raml">Mahatet El Raml</option>
+                    <option value="agami">Agami</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="signup-password">Create Password:</label>
+                <input type="password" id="signup-password" name="password" minlength="6" required="required" />
+            </div>
+
+            <button type="submit" class="btn">Sign Up &amp; Continue</button>
+        </form>
+    </section>
+
+</main>
+
+<footer id="main-footer">
+    <div class="contact">
+        <p>Contact us!</p>
+        <div id="mail">
+            <p>Email address: AlexUni_Bus@gamil.com</p>
+        </div>
+    </div>
+    <p> 2026 AlexUni Bus Transportation System</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

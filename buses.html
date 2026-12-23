@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlexUni Bus | Available Buses</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="main-header">
+    <h1>AlexUni Bus</h1>
+    <p>Flexible University Bus Transportation for Alexandria Students</p>
+
+    <nav id="main-nav">
+        <button type="button" id="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="login.html">Login / Sign Up</a></li>
+            <li><a href="customize-trip.html">Customize Trip</a></li>
+            <li><a href="buses.html" class="active">Available Buses</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <li><a href="confirmation.html">Confirmation</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="container">
+
+    <!-- Selected Route -->
+    <section id="route-summary" class="card">
+        <h2>Step 3: Available Buses &amp; Tickets</h2>
+        <p id="selected-route-text">Showing full round-trip buses matching your selected schedule and stops.</p>
+        <a href="customize-trip.html" class="btn-secondary">Change Time or Location</a>
+    </section>
+
+    <!-- Flowchart "No Tickets Available" Message Box (Hidden by default via CSS/JS) -->
+    <section id="no-tickets-alert" class="alert-box hidden">
+        <h3>No Tickets Available for This Exact Slot</h3>
+        <p>All buses for this time are currently full. Please change your departure/return time or pickup location.</p>
+        <a href="customize-trip.html" class="btn">Modify Trip Details</a>
+    </section>
+
+    <!-- Available Buses Table -->
+    <section id="buses-list-section" class="card">
+        <h3>Select Your Bus Ticket</h3>
+
+        <table class="data-table" id="buses-table">
+            <thead>
+            <tr>
+                <th>Bus Line</th>
+                <th>Pickup Stop</th>
+                <th>Departure</th>
+                <th>Return</th>
+                <th>Seats Left</th>
+                <th>Full Ticket Price</th>
+                <th>Action</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Bus A1 (Express)</td>
+                <td>Smouha / Sidi Gaber</td>
+                <td>08:30 AM</td>
+                <td>04:00 PM</td>
+                <td>12 Seats</td>
+                <td>85 EGP</td>
+                <td><a href="checkout.html" class="btn">Select Ticket</a></td>
+            </tr>
+            <tr>
+                <td>Bus B2 (Club Late Line)</td>
+                <td>Smouha / Gleem</td>
+                <td>08:30 AM</td>
+                <td>06:30 PM</td>
+                <td>7 Seats</td>
+                <td>90 EGP</td>
+                <td><a href="checkout.html" class="btn">Select Ticket</a></td>
+            </tr>
+            <tr>
+                <td>Bus C3 (Night Line)</td>
+                <td>Miami / Sidi Gaber</td>
+                <td>10:30 AM</td>
+                <td>08:30 PM</td>
+                <td>15 Seats</td>
+                <td>95 EGP</td>
+                <td><a href="checkout.html" class="btn">Select Ticket</a></td>
+            </tr>
+            </tbody>
+        </table>
+    </section>
+
+</main>
+
+<footer id="main-footer">
+    <div class="conact">
+        <p>Contact us!</p>
+        <div id="mail">
+            <p>Email address: AlexUni_Bus@gamil.com <a href="https://mail.google.com/mail/u/0/?hl=ar#inbox"></a></p>
+        </div>
+    </div>
+    <p> 2026 AlexUni Bus Transportation System</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

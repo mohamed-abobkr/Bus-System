@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AlexUni Bus | Student Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header id="main-header">
+    <h1>AlexUni Bus</h1>
+    <p>Flexible University Bus Transportation for Alexandria Students</p>
+
+    <nav id="main-nav">
+        <button type="button" id="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+        <ul>
+            <li><a href="index.html" class="active">Dashboard</a></li>
+            <li><a href="login.html">Login / Sign Up</a></li>
+            <li><a href="customize-trip.html">Customize Trip</a></li>
+            <li><a href="buses.html">Available Buses</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+            <li><a href="confirmation.html">Confirmation</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="container">
+    <section id="welcome-banner" class="card">
+        <h2>Welcome to AlexUni Bus Dashboard</h2>
+        <p>
+            Your reliable, flexible commute between Alexandria and university.
+            Book single-day or weekly round-trip tickets, choose your exact neighborhood stop,
+            and stay late for university clubs with peace of mind.
+        </p>
+        <div class="action-buttons">
+            <a href="login.html" class="btn">Subscribe &amp; Book a Ticket</a>
+            <a href="#features-section" class="btn-secondary">Explore Features</a>
+        </div>
+    </section>
+
+    <!-- Key Features Section -->
+    <section id="features-section" class="card">
+        <h2>Why Choose AlexUni Bus?</h2>
+
+        <div class="features-grid">
+            <article class="feature-box">
+                <h3>1. Single-Day or Full-Week Plans</h3>
+                <p>No need to lock yourself into a full semester subscription. Book by the day or customize your weekly schedule.</p>
+            </article>
+
+            <article class="feature-box">
+                <h3>2. Late Return Buses (After 4:00 PM)</h3>
+                <p>Participating in student clubs or evening events? Catch safe return buses at 6:30 PM and 8:30 PM directly from campus.</p>
+            </article>
+
+            <article class="feature-box">
+                <h3>3. Full Round-Trip Ticket</h3>
+                <p>One ticket covers both your morning pickup from Alexandria and your return trip back home—no double booking needed.</p>
+            </article>
+
+            <article class="feature-box">
+                <h3>4. Wider Alexandria Coverage</h3>
+                <p>Multiple pickup and drop-off points across Alexandria neighborhoods so you do not rely on extra public transport.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Available Plans Overview -->
+    <section id="plans-overview" class="card">
+        <h2>Available Subscription Plans &amp; Timings</h2>
+        <table class="data-table">
+            <thead>
+            <tr>
+                <th>Plan Type</th>
+                <th>Flexibility</th>
+                <th>Available Departure Times</th>
+                <th>Available Return Times</th>
+                <th>Starting Price</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong>Single Day Ticket</strong></td>
+                <td>Any specific date you choose</td>
+                <td>07:00 AM, 08:30 AM, 10:30 AM</td>
+                <td>02:30 PM, 04:00 PM, 06:30 PM, 08:30 PM</td>
+                <td>85 EGP / Day</td>
+            </tr>
+            <tr>
+                <td><strong>Full Week Ticket</strong></td>
+                <td>Custom days or entire week (Sat–Thu)</td>
+                <td>Custom time per day</td>
+                <td>Custom time per day (includes late slots)</td>
+                <td>450 EGP / Week</td>
+            </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Bottom Call to Action -->
+    <section id="start-booking-cta" class="card">
+        <h2>Ready to Book Your Ride?</h2>
+        <p>Log in to your student account or sign up in seconds to customize your schedule and reserve your seat.</p>
+        <a href="login.html" class="btn">Login / Sign Up to Start Booking</a>
+    </section>
+
+</main>
+<footer id="main-footer">
+        <div class="contact">
+            <p>Contact us!</p>
+            <div id="mail">
+                <p>Email address: AlexUni_Bus@gamil.com</p>
+            </div>
+        </div>
+    <p> 2026 AlexUni Bus Transportation System</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
